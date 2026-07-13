@@ -35,7 +35,7 @@ CPU · memory · disks · network · processes · GPU · temps — desktop widge
 ## Install
 
 ```bash
-git clone https://github.com/Callummadden/btop-monitor.git
+git clone https://github.com/cmadzz/btop-monitor.git
 cd btop-monitor
 ./install.sh
 kquitapp6 plasmashell; plasmashell &
