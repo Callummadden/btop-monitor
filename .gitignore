@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.idea/
+.vscode/
+*.qmlc
+*.jsc
+
+# Runtime / secrets (daemon writes under $XDG_RUNTIME_DIR — never commit)
+*.token
+token
+history.json
+
+# Packaging / local junk
+*.plasmoid
+*.tar.gz
+*.zip
+.cache/
+dist/
+build/

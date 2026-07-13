@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="useFahrenheit" type="Bool"><default>false</default></entry>
+    <entry name="showGpu" type="Bool"><default>true</default></entry>
+    <entry name="showIgpu" type="Bool"><default>false</default></entry>
+    <entry name="showNetwork" type="Bool"><default>true</default></entry>
+    <entry name="showDisks" type="Bool"><default>true</default></entry>
+    <entry name="showProcesses" type="Bool"><default>true</default></entry>
+    <entry name="showTemps" type="Bool"><default>true</default></entry>
+    <entry name="showAlerts" type="Bool"><default>true</default></entry>
+    <entry name="showBattery" type="Bool"><default>true</default></entry>
+    <entry name="showFans" type="Bool"><default>true</default></entry>
+    <entry name="showBtrfs" type="Bool"><default>true</default></entry>
+    <entry name="showNetTalkers" type="Bool"><default>true</default></entry>
+    <entry name="showLoadSpark" type="Bool"><default>true</default></entry>
+    <entry name="showGpuSparks" type="Bool"><default>true</default></entry>
+    <entry name="showSpikes" type="Bool"><default>true</default></entry>
+    <entry name="pauseOnHover" type="Bool"><default>true</default></entry>
+    <entry name="denseMode" type="Bool"><default>false</default></entry>
+    <entry name="refreshRate" type="Int"><default>500</default><min>250</min><max>2000</max></entry>
+    <entry name="procLimit" type="Int"><default>30</default><min>5</min><max>80</max></entry>
+    <entry name="layoutMode" type="String"><default>full</default></entry>
+    <entry name="themeMode" type="String"><default>tokyo</default></entry>
+    <entry name="alertCpu" type="Int"><default>90</default></entry>
+    <entry name="alertGpuTemp" type="Int"><default>80</default></entry>
+    <entry name="alertMem" type="Int"><default>90</default></entry>
+    <entry name="alertDisk" type="Int"><default>90</default></entry>
+    <entry name="alertNotify" type="Bool"><default>false</default></entry>
+    <entry name="useDaemonHistory" type="Bool"><default>true</default></entry>
+    <entry name="hideMounts" type="String"><default></default></entry>
+    <entry name="showMounts" type="String"><default></default></entry>
+    <entry name="hideIfaces" type="String"><default></default></entry>
+    <entry name="showIfaces" type="String"><default>wlan0,tailscale0</default></entry>
+  </group>
+</kcfg>

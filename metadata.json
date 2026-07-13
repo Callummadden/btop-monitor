@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Callum Madden"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "btop-style system monitor for Plasma 6 — CPU, memory, disks, network, GPU, processes",
+        "FormFactors": [
+            "desktop"
+        ],
+        "Icon": "utilities-system-monitor",
+        "Id": "com.callum.btopmonitor",
+        "License": "GPL-3.0",
+        "Name": "BTOP Monitor"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
